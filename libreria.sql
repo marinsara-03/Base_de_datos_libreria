@@ -130,3 +130,14 @@ VALUES
 (8, 8, '2024-11-08', 'cancelled'),
 (9, 10, '2024-11-09', 'active'),
 (10, 1, '2024-11-10', 'active');
+
+CREATE USER
+'nombre'@'host' IDENTIFIED
+BY 'contraseña';
+
+GRANT SELECT 
+ON libreria.* 
+TO 'lector_grupo'@'localhost';
+
+SHOW GRANTS 
+FOR 'lector_grupo'@'localhost';
